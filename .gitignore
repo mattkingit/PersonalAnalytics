@@ -1,0 +1,32 @@
+# Power BI cache
+**/.pbi/
+
+# Local settings
+**/.pbir.local
+**/*.local.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Temporary exports
+exports/
+temp/

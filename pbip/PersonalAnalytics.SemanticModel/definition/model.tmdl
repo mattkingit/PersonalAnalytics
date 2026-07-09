@@ -1,0 +1,20 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Report_Metadata"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table Report_Metadata
+ref table DateTableTemplate_ebcf1879-1ae4-4eca-89c5-fe1a779fdd41
+ref table LocalDateTable_8fa9b5dc-45e8-4306-bc75-007c6ec68536
+
+ref cultureInfo en-US
+

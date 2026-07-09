@@ -1,0 +1,74 @@
+table Report_Metadata
+	lineageTag: b3b6476a-bbff-4f08-b73c-f6b5a55b9b87
+
+	measure 'Report Version' = ```
+			
+			        "v0.1.0"
+			```
+		lineageTag: 56e32daa-8437-4a18-b7b0-fa57e3374ad8
+
+	measure 'Report Author' = ```
+			
+			        "Matthew King"
+			```
+		lineageTag: 7185c304-d665-4b01-90d1-1be1d654e43d
+
+	measure 'Report Name' = ```
+			
+			        "Personal Analytics"
+			```
+		lineageTag: 6cd60f5f-f4d4-4ca0-ad0e-651fb0e9d2b3
+
+	measure 'Last Refresh' = ```
+			
+			MAX(Report_Metadata[RefreshDateTime])
+			
+			```
+		lineageTag: 9e8a3214-3e00-4b8f-b1a3-045626d73d95
+
+	measure 'Report Footer' = ```
+			
+			    "Last Refresh: "
+			    & FORMAT([Last Refresh], "MMM d, yyyy h:mm")
+			    & UNICHAR(10)
+			    & "Version: "
+			    & [Report Version]
+			    & UNICHAR(10)
+			    & "Author: "
+			    & [Report Author]
+			
+			```
+		lineageTag: ca2735e8-e415-4ed2-b821-ad8f1f62859d
+
+	column RefreshDateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 732a5e77-64bc-45da-b63c-1ac46b7a258c
+		summarizeBy: none
+		sourceColumn: RefreshDateTime
+
+		variation Variation
+			isDefault
+			relationship: 3781a878-720b-4686-bb71-25a2562c548b
+			defaultHierarchy: LocalDateTable_8fa9b5dc-45e8-4306-bc75-007c6ec68536.'Date Hierarchy'
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Report_Metadata = m
+		mode: import
+		source =
+				let
+				    Source =
+				        #table(
+				            {"RefreshDateTime"},
+				            {{DateTime.LocalNow()}}
+				        )
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,33 @@
+{
+  "name": "Personal Analytics",
+  "dataColors": [
+    "#2563EB",
+    "#0891B2",
+    "#16A34A",
+    "#F97316",
+    "#D97706",
+    "#DC2626",
+    "#7C3AED",
+    "#EC4899"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#2563EB",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold",
+            "color": {
+              "solid": {
+                "color": "#0F172A"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

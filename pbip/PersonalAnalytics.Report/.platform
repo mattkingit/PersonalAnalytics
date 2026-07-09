@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "PersonalAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "dfa17d33-f52c-4da6-9bf8-9d1861fd22cd"
+  }
+}

@@ -1,0 +1,44 @@
+
+DEFINE
+    MEASURE Report_Metadata[Last Refresh Display] =
+        FORMAT(
+            MAX(Report_Metadata[RefreshDateTime]),
+            "MMM d, yyyy h:mm tt"
+        )
+
+EVALUATE
+ROW(
+    "Refresh Time",
+    [Last Refresh Display]
+)
+
+DEFINE
+    MEASURE Report_Metadata[Report Version] =
+        "v0.1.0"
+
+EVALUATE
+ROW(
+    "Version",
+    [Report Version]
+)
+
+
+DEFINE
+    MEASURE Report_Metadata[Report Author] =
+        "Matthew King"
+
+EVALUATE
+ROW(
+    "Author",
+    [Report Author]
+)
+
+DEFINE
+    MEASURE Report_Metadata[Report Name] =
+        "Personal Analytics"
+
+EVALUATE
+ROW(
+    "Report Name",
+    [Report Name]
+)

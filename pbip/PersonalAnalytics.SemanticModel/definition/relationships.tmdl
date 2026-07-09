@@ -1,0 +1,5 @@
+relationship 3781a878-720b-4686-bb71-25a2562c548b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Report_Metadata.RefreshDateTime
+	toColumn: LocalDateTable_8fa9b5dc-45e8-4306-bc75-007c6ec68536.Date
+
